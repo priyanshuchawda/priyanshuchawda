@@ -1,8 +1,8 @@
 # Priyanshu Chawda
 
-**AI systems · developer tools · performance engineering**
+**Native systems · on-device AI · performance engineering**
 
-I’m a computer engineering student in India, building software that makes AI agents more useful, native applications more efficient, and complex systems easier to understand.
+I’m a computer engineering student in India building hardware-aware applications, local AI systems, and tools that make everyday software more useful. I’m especially interested in what ordinary consumer devices can do when software is engineered around their capabilities.
 
 [Portfolio](https://priyanshuworks.tech/) · [LinkedIn](https://www.linkedin.com/in/priyanshuchawda) · [All repositories](https://github.com/priyanshuchawda?tab=repositories)
 
@@ -10,14 +10,12 @@ I’m a computer engineering student in India, building software that makes AI a
 
 ## Start here
 
-| Project | What it does |
-| :--- | :--- |
-| 🎥 **[ScreenRecorder](https://github.com/priyanshuchawda/screen-recorder)** | Lightweight native screen recording for Windows and Fedora, with hardware-accelerated video encoding. |
-| 🔎 **[CodeAudit MCP](https://github.com/priyanshuchawda/codeaudit)** | Read-only repository intelligence for coding agents: inspect, audit, verify and plan before modifying code. |
-| 🧬 **[Google Health MCP](https://github.com/priyanshuchawda/google-health-mcp)** | Self-hosted, schema-aware Google Health integration for MCP-compatible assistants. |
-| 🧭 **[AgentOps Flight Deck](https://github.com/priyanshuchawda/agentops-flight-deck-submission)** | An operator interface for agent traces, evidence, failures, risk gates and human approvals. |
-| 🧪 **[Long-context coding benchmark](https://github.com/priyanshuchawda/long-context-coding-benchmark)** | A reproducible pilot for evaluating coding agents against real upstream fixes and isolated hidden tests. |
-| 📚 **[ProofPilot AI](https://github.com/priyanshuchawda/proofpilot-ai)** | Evidence-first retrieval and decision support, with citation validation, traceable retrieval and local evaluation. |
+- 🎥 **[ScreenRecorder](https://github.com/priyanshuchawda/screen-recorder)** — Lightweight native screen recording for Windows and Fedora, with hardware-accelerated encoding. [Website](https://screenrecording.pages.dev/) · [Downloads](https://github.com/priyanshuchawda/screen-recorder/releases)
+- 🌐 **[Portfolio](https://github.com/priyanshuchawda/portfolio)** — My personal engineering site, built with Next.js, TypeScript and structured search metadata. [Visit](https://priyanshuworks.tech/)
+- ◈ **[Nimbule](https://github.com/priyanshuchawda/nimbule)** — Android home-screen widgets with Material You styling, event-driven refresh and resource-conscious rendering.
+- 🧬 **[Google Health MCP](https://github.com/priyanshuchawda/google-health-mcp)** — Self-hosted, schema-aware health API integration for MCP assistants.
+- 📷 **[VeloxCamera](https://github.com/priyanshuchawda/VeloxCamera)** — Experimental native Android camera project exploring device capabilities, image quality, responsiveness and GPU-aware optimization.
+- 🧠 **[GemmaControl](https://github.com/priyanshuchawda/gemma_control)** — On-device Android productivity agent using FunctionGemma and LiteRT-LM, with local storage and user-confirmed actions.
 
 ## The engineering behind the projects
 
@@ -39,6 +37,10 @@ I’m a computer engineering student in India, building software that makes AI a
 
 ### Agents, tooling & reliability
 
+- 🔎 **[CodeAudit MCP](https://github.com/priyanshuchawda/codeaudit)** — Read-only repository inspection, evidence-based audits and safer coding-agent workflows.
+- 🧭 **[AgentOps Flight Deck](https://github.com/priyanshuchawda/agentops-flight-deck-submission)** — Operator interface for agent traces, evidence, failures and human approvals.
+- 🧪 **[Long-context coding benchmark](https://github.com/priyanshuchawda/long-context-coding-benchmark)** — Reproducible evaluation pilot using real upstream fixes and isolated hidden tests.
+- 📚 **[ProofPilot AI](https://github.com/priyanshuchawda/proofpilot-ai)** — Evidence-first retrieval, citation validation and evaluation.
 - 🛰️ **[TracePilot](https://github.com/priyanshuchawda/tracepilot-gemini-cli)** — Gemini CLI fork exploring observable, evidence-guided repository repair and deterministic evaluation.
 - 🔍 **[ghfind](https://github.com/priyanshuchawda/ghfind)** — Local CLI and web UI for discovering relevant GitHub issues and pull requests through natural language.
 
