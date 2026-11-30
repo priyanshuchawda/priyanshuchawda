@@ -6,7 +6,7 @@ I’m a computer engineering student in India, building software that makes AI a
 
 [Portfolio](https://priyanshuworks.tech/) · [LinkedIn](https://www.linkedin.com/in/priyanshuchawda) · [All repositories](https://github.com/priyanshuchawda?tab=repositories)
 
-> **Build it. Measure it. Make it better.**
+![Build. Measure. Improve. — Personal engineering workbench](assets/workbench.svg)
 
 ## Start here
 
@@ -26,6 +26,14 @@ I’m a computer engineering student in India, building software that makes AI a
 **Agent infrastructure.** CodeAudit keeps repository inspection read-only; Google Health MCP's capability catalog covers 44 documented data-type entries, with operation-specific access boundaries. [CodeAudit on npm](https://www.npmjs.com/package/@priyanshuchawda/codeaudit) · [Health MCP source](https://github.com/priyanshuchawda/google-health-mcp)
 
 **Evaluation.** The long-context benchmark starts with three real Next.js fixes, separates solver and evaluation worktrees, and applies hidden tests only during evaluation. [Benchmark methodology](https://github.com/priyanshuchawda/long-context-coding-benchmark)
+
+## Recent releases
+
+<!-- releases:start -->
+[ScreenRecorder releases](https://github.com/priyanshuchawda/screen-recorder/releases) · [CodeAudit releases](https://github.com/priyanshuchawda/codeaudit/releases) · [Google Health MCP releases](https://github.com/priyanshuchawda/google-health-mcp/releases)
+<!-- releases:end -->
+
+<sub>Stable GitHub releases from selected public projects. Refreshed weekly when the release workflow succeeds.</sub>
 
 ## More from the workbench
 
@@ -51,6 +59,10 @@ I’m a computer engineering student in India, building software that makes AI a
 - Local AI inference and efficient ML on consumer hardware.
 - GPU-accelerated native software, profiling and resource-aware design.
 - Applied mathematics, machine learning and reproducible experiments.
+
+## Engineering notes
+
+[Design decisions from the workbench](notes/README.md) — native pipelines, agent-tool boundaries, isolated evaluation and citation validity.
 
 ## Tools I reach for
 
