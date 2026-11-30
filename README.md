@@ -1,98 +1,81 @@
-<div align="center">
-  <h1 align="center">Hi there, I'm Priyanshu 👋</h1>
-  
-  <p align="center">
-    <i>📍 India | 🤖 AI Agent Engineer | ⚡ Building Developer Tools | 🏆 Competitive Programmer</i>
-  </p>
-  
-  <p align="center">
-    <b>Building AI-powered developer tools, agentic workflows, and scalable software — one project at a time.</b>
-  </p>
+# Priyanshu Chawda
 
-  <a href="https://priyanshuworks.tech/">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=4000&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Building+AI+Agents...;Shipping+Fast...;Learning+Relentlessly..." alt="Typing SVG" />
-  </a>
-</div>
+**AI systems · developer tools · performance engineering**
 
----
+I’m a computer engineering student in India, building software that makes AI agents more useful, native applications more efficient, and complex systems easier to understand.
 
-### 🔭 Current Focus
+[Portfolio](https://priyanshuworks.tech/) · [LinkedIn](https://www.linkedin.com/in/priyanshuchawda) · [All repositories](https://github.com/priyanshuchawda?tab=repositories)
 
-- 🤖 Building AI agents using MCP + Gemini/OpenAI
-- ⚡ Shipping devtools every week
-- 📈 Growing my personal brand in AI
-- 🧠 Preparing for top-tier internships
+![Build. Measure. Improve. — Personal engineering workbench](assets/workbench.svg)
 
-### 🚀 What I'm Building
+## Start here
 
-- 🌐 **[Portfolio](https://priyanshuworks.tech)** — My home base for AI engineering, agentic systems, and developer tools.
-- 🔎 **[codeaudit](https://github.com/priyanshuchawda/codeaudit)** — Read-only MCP server for repository inspection, code audits, documentation evidence, and issue/PR planning.
-- 🧭 **[AgentOps Flight Deck](https://github.com/priyanshuchawda/agentops-flight-deck-submission)** — Operational interface for AI-agent traces, evidence, risk gates, repair, and human approval.
-- ⚖️ **[H2S Legal First Aid](https://github.com/priyanshuchawda/h2s-legal-first-aid)** — Safety-first legal information and preparation support for Indian employees and freelancers.
-- 📚 **[ProofPilot AI](https://github.com/priyanshuchawda/proofpilot-ai)** — Evidence-first GenAI copilot with secure ingestion, retrieval, citations, and evaluation.
-- 🛰️ **[Aditya-L1 CME Detection](https://github.com/priyanshuchawda/aditya-L1)** — Solar-wind analysis tooling for coronal mass-ejection detection.
-- 🎥 **[QuickCut](https://github.com/priyanshuchawda/vid)** — AI-powered Electron desktop video editor for fast edits and professional exports.
+| Project | What it does |
+| :--- | :--- |
+| 🎥 **[ScreenRecorder](https://github.com/priyanshuchawda/screen-recorder)** | Lightweight native screen recording for Windows and Fedora, with hardware-accelerated video encoding. |
+| 🔎 **[CodeAudit MCP](https://github.com/priyanshuchawda/codeaudit)** | Read-only repository intelligence for coding agents: inspect, audit, verify and plan before modifying code. |
+| 🧬 **[Google Health MCP](https://github.com/priyanshuchawda/google-health-mcp)** | Self-hosted, schema-aware Google Health integration for MCP-compatible assistants. |
+| 🧭 **[AgentOps Flight Deck](https://github.com/priyanshuchawda/agentops-flight-deck-submission)** | An operator interface for agent traces, evidence, failures, risk gates and human approvals. |
+| 🧪 **[Long-context coding benchmark](https://github.com/priyanshuchawda/long-context-coding-benchmark)** | A reproducible pilot for evaluating coding agents against real upstream fixes and isolated hidden tests. |
+| 📚 **[ProofPilot AI](https://github.com/priyanshuchawda/proofpilot-ai)** | Evidence-first retrieval and decision support, with citation validation, traceable retrieval and local evaluation. |
 
----
+## The engineering behind the projects
 
-<table align="center" style="border: none;">
-<tr>
-<td width="50%" valign="top">
+**Native systems.** ScreenRecorder's Windows implementation uses C++20, Windows Graphics Capture, D3D11, Media Foundation and WASAPI. Its Fedora edition uses PipeWire and GStreamer. [Releases](https://github.com/priyanshuchawda/screen-recorder/releases) · [Project website](https://screenrecording.pages.dev/)
 
-### 🛠️ Tech Stack & Tools
+**Agent infrastructure.** CodeAudit keeps repository inspection read-only; Google Health MCP's capability catalog covers 44 documented data-type entries, with operation-specific access boundaries. [CodeAudit on npm](https://www.npmjs.com/package/@priyanshuchawda/codeaudit) · [Health MCP source](https://github.com/priyanshuchawda/google-health-mcp)
 
-**Languages**<br/>
-<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB" />
-<img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-<img src="https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=c%2B%2B&logoColor=00599C" />
-<img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+**Evaluation.** The long-context benchmark starts with three real Next.js fixes, separates solver and evaluation worktrees, and applies hidden tests only during evaluation. [Benchmark methodology](https://github.com/priyanshuchawda/long-context-coding-benchmark)
 
-**Frameworks**<br/>
-<img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=node.js&logoColor=339933" />
-<img src="https://img.shields.io/badge/Dash-000000?style=for-the-badge&logo=plotly&logoColor=008DE4" />
-<img src="https://img.shields.io/badge/Streamlit-000000?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" />
+## Recent releases
 
-**AI / Infra**<br/>
-<img src="https://img.shields.io/badge/Gemini-000000?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" />
-<img src="https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=2496ED" />
-<img src="https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032" />
-<img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FCC624" />
+<!-- releases:start -->
+[ScreenRecorder releases](https://github.com/priyanshuchawda/screen-recorder/releases) · [CodeAudit releases](https://github.com/priyanshuchawda/codeaudit/releases) · [Google Health MCP releases](https://github.com/priyanshuchawda/google-health-mcp/releases)
+<!-- releases:end -->
 
-</td>
-<td width="50%" valign="top">
+<sub>Stable GitHub releases from selected public projects. Refreshed weekly when the release workflow succeeds.</sub>
 
-### ⚡ Quick Stats
+## More from the workbench
 
-🚀 **20+** Projects Built  
-🏆 **Hackathon** Participant   
-🌍 **Open Source** Contributor  
+### Agents, tooling & reliability
 
-</td>
-</tr>
-</table>
+- 🛰️ **[TracePilot](https://github.com/priyanshuchawda/tracepilot-gemini-cli)** — Gemini CLI fork exploring observable, evidence-guided repository repair and deterministic evaluation.
+- 🔍 **[ghfind](https://github.com/priyanshuchawda/ghfind)** — Local CLI and web UI for discovering relevant GitHub issues and pull requests through natural language.
 
----
+### Applied AI & product experiments
 
-### GitHub Stats
+- 🌿 **[SaafSky](https://github.com/priyanshuchawda/saafsky)** — Air-quality forecasts, household-aware guidance and bilingual AI assistance. [Live app](https://saafsky.vercel.app)
+- 🧫 **[LaunchLab](https://github.com/priyanshuchawda/launchlab)** — Frontend product experiment for designing and tracking startup growth tests. [Demo](https://launchlab-growth.vercel.app)
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyanshuchawda&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshuchawda&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</div>
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=priyanshuchawda&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15" />
-</div>
+### Hardware & embedded experiments
 
-<div align="center">
-  <br>
-  <img src="https://komarev.com/ghpvc/?username=priyanshuchawda&label=Profile%20views&color=0e75b6&style=flat" alt="priyanshuchawda" />
-</div>
+- ✏️ **[ESP32 DVD Plotter](https://github.com/priyanshuchawda/esp32-dvd-plotter)** — Repurposed DVD-drive mechanics, microcontroller firmware, G-code tooling and a custom adapter PCB design.
+- ⏱️ **[Offline Medicine Reminder](https://github.com/priyanshuchawda/smart-medicine-reminder-esp8266)** — ESP8266 prototype with an RTC, OLED, configurable reminders and persistent acknowledgement.
+- 🌱 **[AgriRover](https://github.com/priyanshuchawda/AgriRover)** — Precision-agriculture controller and simulator exploring bounded autonomy and safety supervision; physical commissioning remains pending.
+
+## What I'm exploring
+
+- Agent runtimes, MCP, tool execution, evaluation and observability.
+- Local AI inference and efficient ML on consumer hardware.
+- GPU-accelerated native software, profiling and resource-aware design.
+- Applied mathematics, machine learning and reproducible experiments.
+
+## Engineering notes
+
+[Design decisions from the workbench](notes/README.md) — native pipelines, agent-tool boundaries, isolated evaluation and citation validity.
+
+## Tools I reach for
+
+**Languages:** Python, C++, TypeScript, JavaScript, Kotlin  
+**Systems:** Windows native APIs, Android, Linux, ESP32 / ESP8266  
+**AI & infrastructure:** MCP, model APIs, retrieval systems, evaluation harnesses, GitHub Actions
+
+## How I work
+
+I like projects where correctness matters as much as functionality: bounded resource usage, explicit failure handling, reproducible tests and documentation that tells you what actually works.
+
+I’m learning in public through the things I build.
 
 ---
 
-<div align="center">
-  <a href="https://priyanshuworks.tech/"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/priyanshuchawda"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=0077B5" /></a>
-  <a href="https://github.com/priyanshuchawda"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
-</div>
+[Explore my portfolio ↗](https://priyanshuworks.tech/) · [Connect on LinkedIn ↗](https://www.linkedin.com/in/priyanshuchawda)

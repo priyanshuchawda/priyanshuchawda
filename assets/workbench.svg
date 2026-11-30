@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 148" role="img" aria-labelledby="title desc">
+  <title id="title">Engineering Workbench</title>
+  <desc id="desc">Build. Measure. Improve. A diagram of an iterative engineering loop.</desc>
+  <rect x="0.5" y="0.5" width="839" height="147" rx="12" fill="#121b29" stroke="#334155"/>
+  <path d="M 0 116 H 840 M 480 0 V 148" stroke="#263346" stroke-width="1"/>
+  <path d="M 20 15 H 40 M 30 5 V 25" stroke="#7dd3bf" stroke-width="1.5"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <text x="32" y="43" font-size="13" letter-spacing="2" fill="#7dd3bf">PERSONAL ENGINEERING LAB</text>
+    <text x="30" y="79" font-size="32" font-weight="700" fill="#f8fafc">Build. Measure. Improve.</text>
+    <text x="32" y="103" font-size="14" fill="#cbd5e1">AI systems / native software / evaluation</text>
+    <g font-size="11" letter-spacing="1" fill="#94a3b8">
+      <text x="32" y="135">WORKBENCH / PC</text><text x="803" y="135" text-anchor="end">ITERATE &amp; VERIFY</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#7dd3bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 560 48 H 654 l -7 -7 m 7 7 l -7 7 M 704 69 V 88 H 618 l 7 -7 m -7 7 l 7 7 M 564 77 V 48"/>
+    <rect x="528" y="32" width="72" height="36" rx="6" fill="#172638"/>
+    <rect x="668" y="32" width="100" height="36" rx="6" fill="#172638"/>
+    <rect x="528" y="76" width="90" height="24" rx="5" fill="#172638"/>
+  </g>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="600" fill="#e2e8f0" text-anchor="middle">
+    <text x="564" y="55">BUILD</text><text x="718" y="55">MEASURE</text><text x="573" y="92">IMPROVE</text>
+  </g>
+</svg>
