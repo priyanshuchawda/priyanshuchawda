@@ -1,29 +1,40 @@
 # Priyanshu Chawda
 
-**Native systems · on-device AI · performance engineering**
+**AI · Software Systems · Applied Research**
 
-I’m a computer engineering student in India building hardware-aware applications, local AI systems, and tools that make everyday software more useful. I’m especially interested in what ordinary consumer devices can do when software is engineered around their capabilities.
+I'm a computer engineering undergraduate in Pune, India. I build software across machine learning, native systems and developer infrastructure, with an interest in performance, reliability and how computing systems behave in practice.
 
 [Portfolio](https://priyanshuworks.tech/) · [LinkedIn](https://www.linkedin.com/in/priyanshuchawda) · [All repositories](https://github.com/priyanshuchawda?tab=repositories)
 
-![Build. Measure. Improve. — Personal engineering workbench](assets/workbench.svg)
+## Selected work
 
-## Start here
+- **[ScreenRecorder](https://github.com/priyanshuchawda/screen-recorder)** — Native Windows and Fedora screen recording with hardware-accelerated video encoding. Windows uses C++23, Windows Graphics Capture, D3D11, Media Foundation and WASAPI. [Releases](https://github.com/priyanshuchawda/screen-recorder/releases)
+- **[Retenqo](https://github.com/priyanshuchawda/retenqo)** — Local-first Android intelligence with quantized GGUF inference, source-linked memory, permission-controlled capture and encrypted persistence. [Website and downloads](https://retenqo.pages.dev)
+- **[PIDFactory](https://github.com/priyanshuchawda/pidfactory-visual-benchmark)** — Programmable visual evaluation of multimodal models on engineering diagrams, with deterministic generation, executable reference answers, artifact validation and controlled diagnostic experiments. [Evaluation methodology](https://github.com/priyanshuchawda/pidfactory-visual-benchmark/blob/HEAD/EVALUATION.md)
+- **[Nimbule](https://github.com/priyanshuchawda/nimbule)** — Native Android widgets, event-driven refresh and resource-conscious rendering, developed and profiled on consumer hardware. [Website](https://nimbule.pages.dev/)
+- **[Delhi AirCast](https://github.com/priyanshuchawda/Delhi-AirCast-PS13)** — Air-quality forecasting with time-aware evaluation, documented data provenance and published model artifacts. [Dataset](https://www.kaggle.com/datasets/priyanshuchawda/delhi-aircast-training-data) · [Model card](https://huggingface.co/priyanshuchawda/delhi-aircast-historical-pm25)
+- **[Google Health MCP](https://github.com/priyanshuchawda/google-health-mcp)** — Self-hosted AI integration infrastructure covering 44 documented health data-type entries, with schema-aware operations, OAuth and operation-specific permissions.
 
-- 🎥 **[ScreenRecorder](https://github.com/priyanshuchawda/screen-recorder)** — Lightweight native screen recording for Windows and Fedora, with hardware-accelerated encoding. [Website](https://screenrecording.pages.dev/) · [Downloads](https://github.com/priyanshuchawda/screen-recorder/releases)
-- 🌐 **[Portfolio](https://github.com/priyanshuchawda/portfolio)** — My personal engineering site, built with Next.js, TypeScript and structured search metadata. [Visit](https://priyanshuworks.tech/)
-- ◈ **[Nimbule](https://github.com/priyanshuchawda/nimbule)** — Android home-screen widgets with Material You styling, event-driven refresh and resource-conscious rendering.
-- 🧬 **[Google Health MCP](https://github.com/priyanshuchawda/google-health-mcp)** — Self-hosted, schema-aware health API integration for MCP assistants.
-- 📷 **[VeloxCamera](https://github.com/priyanshuchawda/VeloxCamera)** — Experimental native Android camera project exploring device capabilities, image quality, responsiveness and GPU-aware optimization.
-- 🧠 **[GemmaControl](https://github.com/priyanshuchawda/gemma_control)** — On-device Android productivity agent using FunctionGemma and LiteRT-LM, with local storage and user-confirmed actions.
+## Engineering experiments
 
-## The engineering behind the projects
+- **[TracePilot](https://github.com/priyanshuchawda/tracepilot-gemini-cli)** — Gemini CLI fork with Phoenix observability, evidence-guided repair and deterministic evaluation; verified proof-of-concept repair loop.
+- **[Long-context coding benchmark](https://github.com/priyanshuchawda/long-context-coding-benchmark)** — Pilot based on three upstream Next.js fixes, with isolated solver and evaluator worktrees and hidden-test scoring.
+- **[CodeAudit MCP](https://github.com/priyanshuchawda/codeaudit)** — Read-only repository inspection, evidence checks and engineering workflow tools. [npm package](https://www.npmjs.com/package/@priyanshuchawda/codeaudit)
+- **[GemmaControl](https://github.com/priyanshuchawda/gemma_control)** — On-device Android function calling with LiteRT-LM and user-confirmed actions.
+- **[Multi-robot coordination](https://github.com/priyanshuchawda/amr-gnn-coordination)** — ROS 2 simulation of decentralized robot coordination and dynamic communication graphs.
+- **[ESP32 sensing](https://github.com/priyanshuchawda/esp32-ai-builder)** and **[DVD plotter](https://github.com/priyanshuchawda/esp32-dvd-plotter)** — Embedded firmware, sensing, calibration and hardware prototyping.
 
-**Native systems.** ScreenRecorder's Windows implementation uses C++20, Windows Graphics Capture, D3D11, Media Foundation and WASAPI. Its Fedora edition uses PipeWire and GStreamer. [Releases](https://github.com/priyanshuchawda/screen-recorder/releases) · [Project website](https://screenrecording.pages.dev/)
+## Research interests
 
-**Agent infrastructure.** CodeAudit keeps repository inspection read-only; Google Health MCP's capability catalog covers 44 documented data-type entries, with operation-specific access boundaries. [CodeAudit on npm](https://www.npmjs.com/package/@priyanshuchawda/codeaudit) · [Health MCP source](https://github.com/priyanshuchawda/google-health-mcp)
+- Machine learning systems, model inference and numerical reliability.
+- Native software, heterogeneous computing and performance engineering.
+- Scientific computing, data integrity and reproducible experiments.
+- AI evaluation, agent reliability and applied mathematics.
 
-**Evaluation.** The long-context benchmark starts with three real Next.js fixes, separates solver and evaluation worktrees, and applies hidden tests only during evaluation. [Benchmark methodology](https://github.com/priyanshuchawda/long-context-coding-benchmark)
+## Selected external contributions
+
+- [Perseus video editor — multi-agent tool calling](https://github.com/AntiDynamic/perseus-video-editor/pull/14) and [AI editing tools](https://github.com/AntiDynamic/perseus-video-editor/pull/15).
+- [PIDFactory dense benchmark — provider model selection](https://github.com/AntiDynamic/pidfactory-dense-benchmark/pull/10).
 
 ## Recent releases
 
@@ -31,53 +42,10 @@ I’m a computer engineering student in India building hardware-aware applicatio
 [ScreenRecorder releases](https://github.com/priyanshuchawda/screen-recorder/releases) · [CodeAudit releases](https://github.com/priyanshuchawda/codeaudit/releases) · [Google Health MCP releases](https://github.com/priyanshuchawda/google-health-mcp/releases)
 <!-- releases:end -->
 
-<sub>Stable GitHub releases from selected public projects. Refreshed weekly when the release workflow succeeds.</sub>
-
-## More from the workbench
-
-### Agents, tooling & reliability
-
-- 🔎 **[CodeAudit MCP](https://github.com/priyanshuchawda/codeaudit)** — Read-only repository inspection, evidence-based audits and safer coding-agent workflows.
-- 🧭 **[AgentOps Flight Deck](https://github.com/priyanshuchawda/agentops-flight-deck-submission)** — Operator interface for agent traces, evidence, failures and human approvals.
-- 🧪 **[Long-context coding benchmark](https://github.com/priyanshuchawda/long-context-coding-benchmark)** — Reproducible evaluation pilot using real upstream fixes and isolated hidden tests.
-- 📚 **[ProofPilot AI](https://github.com/priyanshuchawda/proofpilot-ai)** — Evidence-first retrieval, citation validation and evaluation.
-- 🛰️ **[TracePilot](https://github.com/priyanshuchawda/tracepilot-gemini-cli)** — Gemini CLI fork exploring observable, evidence-guided repository repair and deterministic evaluation.
-- 🔍 **[ghfind](https://github.com/priyanshuchawda/ghfind)** — Local CLI and web UI for discovering relevant GitHub issues and pull requests through natural language.
-
-### Applied AI & product experiments
-
-- 🌿 **[SaafSky](https://github.com/priyanshuchawda/saafsky)** — Air-quality forecasts, household-aware guidance and bilingual AI assistance. [Live app](https://saafsky.vercel.app)
-- 🧫 **[LaunchLab](https://github.com/priyanshuchawda/launchlab)** — Frontend product experiment for designing and tracking startup growth tests. [Demo](https://launchlab-growth.vercel.app)
-
-### Hardware & embedded experiments
-
-- ✏️ **[ESP32 DVD Plotter](https://github.com/priyanshuchawda/esp32-dvd-plotter)** — Repurposed DVD-drive mechanics, microcontroller firmware, G-code tooling and a custom adapter PCB design.
-- ⏱️ **[Offline Medicine Reminder](https://github.com/priyanshuchawda/smart-medicine-reminder-esp8266)** — ESP8266 prototype with an RTC, OLED, configurable reminders and persistent acknowledgement.
-- 🌱 **[AgriRover](https://github.com/priyanshuchawda/AgriRover)** — Precision-agriculture controller and simulator exploring bounded autonomy and safety supervision; physical commissioning remains pending.
-
-## What I'm exploring
-
-- Agent runtimes, MCP, tool execution, evaluation and observability.
-- Local AI inference and efficient ML on consumer hardware.
-- GPU-accelerated native software, profiling and resource-aware design.
-- Applied mathematics, machine learning and reproducible experiments.
-
-## Engineering notes
-
-[Design decisions from the workbench](notes/README.md) — native pipelines, agent-tool boundaries, isolated evaluation and citation validity.
-
-## Tools I reach for
-
-**Languages:** Python, C++, TypeScript, JavaScript, Kotlin  
-**Systems:** Windows native APIs, Android, Linux, ESP32 / ESP8266  
-**AI & infrastructure:** MCP, model APIs, retrieval systems, evaluation harnesses, GitHub Actions
-
-## How I work
-
-I like projects where correctness matters as much as functionality: bounded resource usage, explicit failure handling, reproducible tests and documentation that tells you what actually works.
-
-I’m learning in public through the things I build.
+<sub>Stable releases from selected projects; refreshed by the existing weekly workflow.</sub>
 
 ---
 
-[Explore my portfolio ↗](https://priyanshuworks.tech/) · [Connect on LinkedIn ↗](https://www.linkedin.com/in/priyanshuchawda)
+[Engineering notes](notes/README.md) · [Portfolio](https://priyanshuworks.tech/) · [LinkedIn](https://www.linkedin.com/in/priyanshuchawda)
+
+I care about reproducible measurements, explicit failure handling, resource-aware design and documentation that distinguishes demonstrated results from work still in progress.
